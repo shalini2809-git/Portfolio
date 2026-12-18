@@ -25,7 +25,7 @@ export const VOID_ARCHIVE = {
   titleLines: ["VOID", "ARCHIVE / 001"] as const,
   microLabel: "AN EXPERIMENT IN HUMAN CONNECTION.",
   subtitle: "A NEW DIMENSION OF CONNECTION.",
-  dossierPath: "/documents/shalini-resume.pdf",
+  dossierPath: "/Portfolio/documents/shalini-resume.pdf",
   recipientEmail: "shalini280904@gmail.com",
   opportunityTypes: [
     "Executive / Leadership Collaboration",

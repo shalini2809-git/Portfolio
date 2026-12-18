@@ -4,6 +4,9 @@
 
 :root {
   color-scheme: dark;
+  --font-space-grotesk: "Trebuchet MS";
+  --font-inter: system-ui;
+  --font-jetbrains-mono: "Courier New";
   --bg-void: #030407;
   --bg-neural: #080d17;
   --bg-graphite: #151d29;

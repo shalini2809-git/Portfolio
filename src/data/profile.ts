@@ -89,8 +89,8 @@ export const PROFILE = {
   philosophy:
     "Making technology accessible through practical education and building digital solutions that solve real problems.",
   portrait: {
-    src: "/images/shalini-portrait.png",
-    fallbackSrc: "/images/shalini-portrait-original.jpg",
+    src: "/Portfolio/images/shalini-portrait.png",
+    fallbackSrc: "/Portfolio/images/shalini-portrait-original.jpg",
     alt: "Shalini B — Tech Entrepreneur, AI & Data Science Educator, and Business Leader",
   },
   coreInterests: [

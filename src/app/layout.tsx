@@ -1,27 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  weight: ["300", "400", "500", "600", "700"],
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-jetbrains-mono",
-  weight: ["400", "500"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(
@@ -53,7 +31,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/shalini-portrait-original.jpg",
+        url: "/Portfolio/images/shalini-portrait-original.jpg",
         width: 1200,
         height: 1200,
         alt: "Shalini B",
@@ -65,7 +43,7 @@ export const metadata: Metadata = {
     title: "Shalini B — Tech Entrepreneur & AI Educator",
     description:
       "Learn continuously. Build practically. Create meaningful impact.",
-    images: ["/images/shalini-portrait-original.jpg"],
+    images: ["/Portfolio/images/shalini-portrait-original.jpg"],
   },
 };
 
@@ -83,7 +61,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} dark`}
+      className="dark"
     >
       <body className="bg-void text-silver-bright antialiased selection:bg-electric/30 selection:text-white">
         {children}

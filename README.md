@@ -1,4 +1,4 @@
-# Shalini B — NEURALVERSE Portfolio
+# Shalini B — Portfolio
 
 Personal 3D portfolio website for **Shalini B** — Tech Entrepreneur, AI & Data Science Educator, Business Leader, and Technology Innovator.
 
